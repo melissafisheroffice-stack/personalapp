@@ -3,7 +3,6 @@
 Project Idea: Personal Development Tracker (Version 1: Begineer friendly)
 
 The app helps users:  
-
 Set goals
 Track habits
 Record daily reflections/journal entries
